@@ -6,7 +6,7 @@
 - **Link repository:** https://github.com/Megood1210/-K24-CNTT3_Frontend_DanhGiaNangLuc
 - **Hệ điều hành (Windows/macOS):** Windows 
 - **Mã commit P2 đã nộp trước phút 90 (gõ `git log --oneline -1`):** 
-- **Phiên bản Node.js (gõ `node -v`):** 
+- **Phiên bản Node.js (gõ `node -v`):** v22.18.0
 
 ## 4.1. Giao diện danh sách sản phẩm
 
